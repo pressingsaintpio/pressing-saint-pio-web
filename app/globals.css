@@ -1,0 +1,78 @@
+:root {
+  --navy: #0a1f42;
+  --navy-deep: #061530;
+  --gold: #b8963c;
+  --gold-light: #d9c08a;
+  --cream: #f7f4ec;
+  --ink: #1b2433;
+  --ink-soft: #5b6472;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+h1 {
+  color: var(--navy);
+  font-size: 1.9rem;
+  margin-top: 10px;
+}
+
+p.lead {
+  color: var(--ink-soft);
+  margin-top: 14px;
+  font-size: 1.02rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid rgba(10, 31, 66, 0.12);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin-top: 24px;
+}
+
+.status-ok {
+  color: #2f6b3f;
+  font-weight: 700;
+}
+
+.status-error {
+  color: #a03d3d;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  margin-top: 20px;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
